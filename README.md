@@ -31,6 +31,42 @@
 - 🔄 **Горячее обновление** — изменения из CLI подхватываются за ~0.3 с.
 - 📅 **Дата и день недели** — можно отключить.
 - 🚀 **Без зависимостей** — только стандартная библиотека Python.
+<details>
+  <summary>⏱️ Посмотреть «живые» часы (встроенный виджет)</summary>
+  <p>Часы ниже тикают в реальном времени и имитируют неоновый стиль.</p>
+  <div style="
+    background: #111;
+    padding: 24px;
+    border-radius: 12px;
+    color: #fff;
+    font-family: 'Courier New', monospace;
+    box-shadow: 0 0 20px rgba(0,234,255,0.3);
+    text-align: center;
+  ">
+    <h2 id="neon-clock-time" style="
+      color: #00eaff;
+      text-shadow: 0 0 10px #00eaff, 0 0 20px #00eaff;
+      font-size: 3rem;
+      margin: 0;
+    ">00:00:00</h2>
+    <p id="neon-clock-date" style="
+      color: #aaa;
+      margin-top: 8px;
+      font-size: 1.1rem;
+    "></p>
+  </div>
+  <script>
+    function updateClock() {
+      const now = new Date();
+      const timeStr = now.toLocaleTimeString('ru-RU', {hour12: false, hour: '2-digit', minute: '2-digit', second: '2-digit'});
+      const dateStr = now.toLocaleDateString('ru-RU');
+      document.getElementById('neon-clock-time').textContent = timeStr;
+      document.getElementById('neon-clock-date').textContent = dateStr;
+    }
+    updateClock();
+    setInterval(updateClock, 1000);
+  </script>
+</details>
 
 ---
 **(C) Корпорация Нофкинк, 2026 г. Все права защищены**
