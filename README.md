@@ -67,12 +67,7 @@
     setInterval(updateClock, 1000);
   </script>
 </details>
-
 ---
-<div align="center">
-
-[![Сайт Nofkink](https://nofkink.tilda.ws/)]
-
-</div>
-
+[<kbd> Перейти на сайт Nofkink </kbd>](https://nofkink.tilda.ws/)
+---
 **(C) Корпорация Нофкинк, 2026 г. Все права защищены**
