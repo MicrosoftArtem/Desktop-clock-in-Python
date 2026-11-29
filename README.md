@@ -71,7 +71,7 @@
 ---
 <div align="center">
 
-[![Сайт Nofkink](https://shields.io)](https://nofkink.tilda.ws/)
+[![Сайт Nofkink](https://nofkink.tilda.ws/)]
 
 </div>
 
