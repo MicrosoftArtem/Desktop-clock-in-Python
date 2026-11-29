@@ -69,5 +69,10 @@
 </details>
 
 ---
-[<kbd> Перейти на сайт Nofkink </kbd>](https://nofkink.tilda.ws/)
+<div align="center">
+
+[![Сайт Nofkink](https://shields.io)](https://nofkink.tilda.ws/)
+
+</div>
+
 **(C) Корпорация Нофкинк, 2026 г. Все права защищены**
